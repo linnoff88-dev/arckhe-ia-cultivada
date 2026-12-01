@@ -77,4 +77,4 @@ guias/              Como cultivar em cada plataforma
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto ARCKHÉ
